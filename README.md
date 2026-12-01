@@ -1,19 +1,26 @@
 
+<!--
+  VIKAS SAHU | FUTURISTIC GITHUB PROFILE
+  Replace all YOUR_USERNAME and social media placeholders.
+-->
+
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,40:111827,100:00E5FF&text=VIKAS%20SAHU&fontColor=00F5FF&fontSize=65&fontAlignY=40&animation=fadeIn&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=18"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:161B33,100:6C00FF&height=200&section=header&text=VIKAS%20SAHU&fontSize=55&fontColor=00FFFF&animation=fadeIn&fontAlignY=35"/>
-
-<!-- TYPING ANIMATION -->
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=2500&pause=800&color=00FFFF&center=true&vCenter=true&width=650&lines=Hey+There!+I'm+Vikas+Sahu+%F0%9F%91%8B;BCA+1st+Year+Student+%F0%9F%8E%93;JAIN+University%2C+Bangalore+%F0%9F%8F%AB;Learning+C+Programming+%F0%9F%92%BB;Future+Software+Developer+%F0%9F%9A%80"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=750&lines=Hello%2C+I'm+Vikas+Sahu;First+Year+BCA+Student;Learning+C+%7C+Python+%7C+Web+Development;Future+Software+Developer;Turning+Ideas+Into+Reality"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=workwithvikas02007&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
 
-<img src="https://img.shields.io/github/followers/workwithvikas02007?style=for-the-badge&color=00FFFF&labelColor=000000&logo=github"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-00F5FF?style=for-the-badge&labelColor=050816"/>
+
+<br/><br/>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00F5FF"/>
+</a>
 
 </div>
 
@@ -21,46 +28,81 @@
 
 ## 👨‍💻 ABOUT ME
 
-```c
-#include <stdio.h>
+<img align="right" width="170" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-int main() {
+Hey there! I'm **Vikas Sahu** 👋
 
-    char name[] = "Vikas Sahu";
-    char education[] = "BCA - 1st Year";
-    char university[] = "JAIN University, Bangalore";
-    char currently_learning[] = "C Programming";
-    char dream[] = "Software Developer";
+🎓 First Year BCA Student at **Jain University, Bangalore**.
 
-    printf("Hello World! 👋\n");
-    printf("Welcome to my GitHub Profile!\n");
+💻 Aspiring Software Developer.
 
-    return 0;
-}
-```
+🌱 Currently learning programming and web development.
 
-- 🎓 BCA 1st Year Student
-- 🏫 JAIN University, Bangalore
-- 💻 Currently Learning C Programming
-- 🌱 Exploring the world of technology
-- 🚀 Aspiring Software Developer
-- ⚡ Believe in: Learn, Build, Repeat!
+🚀 Interested in technology, coding and innovation.
+
+🧠 Building my programming foundation one day at a time.
+
+🎯 My mission is to become a skilled software developer and build amazing things.
+
+<br clear="right"/>
 
 ---
 
-## ⚡ MY TECH STACK
+## ⚡ MY DEVELOPER PROFILE
+
+```javascript
+const vikas = {
+    name: "Vikas Sahu",
+    education: "BCA - First Year",
+    university: "Jain University",
+    location: "Bangalore, India",
+
+    currentlyLearning: [
+        "C Programming",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript"
+    ],
+
+    interests: [
+        "Software Development",
+        "Web Development",
+        "Problem Solving",
+        "Technology"
+    ],
+
+    mindset: "Always Learning 🚀"
+};
+```
+
+---
+
+## 💻 MY TECH ARSENAL
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,html,css,git,github,vscode&theme=dark"/>
+### Programming Languages & Web Technologies
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=c,python,html,css,js&theme=dark&perline=5"/>
 
-<img src="https://img.shields.io/badge/Currently_Learning-C_Programming-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+### Development Tools
 
-<img src="https://img.shields.io/badge/IDE-VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=5"/>
 
 </div>
+
+---
+
+## 🚀 MY LEARNING JOURNEY
+
+| Technology | My Focus |
+|:---|:---|
+| C | Programming Fundamentals |
+| Python | Logic Building |
+| HTML | Web Structure |
+| CSS | Web Designing |
+| JavaScript | Interactive Websites |
 
 ---
 
@@ -68,66 +110,25 @@ int main() {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=workwithvikas02007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=BD00FF&count_private=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=00F5FF&text_color=FFFFFF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=workwithvikas02007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=workwithvikas02007&theme=tokyonight&hide_border=true&background=0D1117&ring=00FFFF&fire=BD00FF"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00F5FF&fire=00F5FF&currStreakLabel=00F5FF"/>
 
 </div>
 
 ---
 
-
----
-
-## 🐍 WATCH MY CONTRIBUTIONS GET EATEN!
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/workwithvikas02007/workwithvikas02007/output/github-contribution-grid-snake-dark.svg"
-  width="100%"
-  alt="Vikas Sahu Contribution Snake"
-/>
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
-
----
-
----
-
-## 👾 DEVELOPER TERMINAL
-
-```bash
-┌──(vikas㉿github)-[~]
-└─$ whoami
-
-Vikas Sahu
-
-└─$ education
-
-BCA 1st Year
-JAIN University, Bangalore
-
-└─$ currently_learning
-
-C Programming
-
-└─$ current_goal
-
-Become a Software Developer 🚀
-
-└─$ mindset
-
-LEARN. BUILD. REPEAT.
-
-└─$ status
-
-[ ONLINE ] 🟢
-```
 
 ---
 
@@ -135,56 +136,42 @@ LEARN. BUILD. REPEAT.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=00FFFF&center=true&vCenter=true&width=500&lines=Let's+Connect+%F0%9F%A4%9D;Find+Me+Across+The+Internet+%F0%9F%8C%8D;Stay+Connected+%E2%9A%A1"/>
-
-<br/>
-
-<a href="https://www.instagram.com/vikasss.png?evlk=YzF0Mm5saHZubnpm">
-<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<a href="https://www.instagram.com/YOUR_INSTAGRAM/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="https://www.facebook.com/share/1BsWiUCsaj/">
-<img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://x.com/Vikassspng">
+<a href="https://github.com/YOUR_USERNAME" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.facebook.com/YOUR_FACEBOOK/" target="_blank">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
+<a href="https://x.com/YOUR_X_USERNAME" target="_blank">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
-
-<a href="https://github.com/workwithvikas02007">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/vikas-sahu-36ab07417?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=header"/>
-
-### 💜 FIND ME • FOLLOW ME • LET'S BUILD TOGETHER
 
 </div>
 
 ---
 
-## 💫 MY DEVELOPER PHILOSOPHY
+## ⚡ MY DEVELOPER PHILOSOPHY
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2500&pause=1000&color=BD00FF&center=true&vCenter=true&width=600&lines=Dream+Big+%F0%9F%9A%80;Start+Small+%F0%9F%92%BB;Stay+Consistent+%E2%9A%A1;Never+Stop+Learning+%F0%9F%94%A5"/>
+### "Dream Big. Code Bigger. Build Beyond Limits."
 
-### "Every expert was once a beginner."
+**LEARN → BUILD → BREAK → IMPROVE → REPEAT**
 
-### CODE • CREATE • REPEAT
+<br/>
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=The+Journey+Has+Just+Started...;Keep+Learning.+Keep+Building.;See+You+At+The+Top!"/>
 
-<!-- ANIMATED FOOTER -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6C00FF,50:161B33,100:000000&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:111827,100:050816&height=120&section=footer"/>
 
 </div>
