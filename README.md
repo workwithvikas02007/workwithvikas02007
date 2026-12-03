@@ -112,13 +112,15 @@ console.log("Welcome to my GitHub profile!");
 
 ## 🟢 MATRIX CONTRIBUTION GRID
 
+## 🟢 MATRIX CONTRIBUTION GRID
+
 <div align="center">
 
-<img width="100%" src="https://ghchart.rshah.org/00FF88/YOUR_USERNAME"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CONTRIBUTION%20MODE-ACTIVE-00FF88?style=for-the-badge&labelColor=050816"/>
+<img
+src="https://ghchart.rshah.org/00FF88/YOUR_USERNAME"
+alt="GitHub Contribution Matrix"
+width="100%"
+/>
 
 </div>
 
@@ -146,9 +148,15 @@ console.log("Welcome to my GitHub profile!");
 
 ## 🏆 GITHUB TROPHIES
 
+## 🏆 GITHUB TROPHIES
+
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+<img
+src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&no-bg=true&column=4"
+alt="GitHub Trophies"
+width="100%"
+/>
 
 </div>
 
