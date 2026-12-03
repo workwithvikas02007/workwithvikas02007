@@ -1,25 +1,18 @@
 
-<!--
-  VIKAS SAHU | ULTIMATE CYBER HACKER GITHUB PROFILE
-  Theme: Matrix Green + Neon Cyan + Purple
-  Replace YOUR_USERNAME with your GitHub username.
--->
+<!-- VIKAS SAHU | CYBER HACKER PROFILE -->
+<!-- Replace ALL occurrences of YOUR_USERNAME with your GitHub username -->
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,25:071A12,55:10102B,100:00F5FF&text=VIKAS%20SAHU&fontColor=00F5FF&fontSize=65&fontAlignY=40&animation=fadeIn&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=18"/>
 
-<!-- TYPING ANIMATION -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1800&pause=400&color=00FF88&center=true&vCenter=true&width=850&lines=Initializing+Vikas+OS...;Hello%2C+I'm+Vikas+Sahu;First+Year+BCA+Student;Learning+C+%7C+Python+%7C+Web+Development;Entering+the+World+of+Programming...;Future+Software+Developer;ACCESS+GRANTED+%E2%9C%85" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1800&pause=400&color=00FF88&center=true&vCenter=true&width=850&lines=Initializing+Vikas+OS...;Hello%2C+I'm+Vikas+Sahu;First+Year+BCA+Student;Learning+C+%7C+Python+%7C+Web+Development;Future+Software+Developer;ACCESS+GRANTED"/>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00F5FF&label=PROFILE+VIEWS"/>
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF88?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-00FF88?style=for-the-badge&labelColor=050816"/>
 
 <img src="https://img.shields.io/badge/BUILDING-THE%20FUTURE-9D4EDD?style=for-the-badge&labelColor=050816"/>
 
@@ -91,7 +84,6 @@ const vikas = {
     ],
 
     mindset: "Always Learning 🚀",
-
     goal: "Become a Skilled Software Developer"
 };
 
@@ -112,25 +104,31 @@ console.log("Welcome to my GitHub profile!");
 
 ## 🟢 MATRIX CONTRIBUTION GRID
 
-## 🟢 MATRIX CONTRIBUTION GRID
-
 <div align="center">
 
-<img
-src="https://ghchart.rshah.org/00FF88/YOUR_USERNAME"
-alt="GitHub Contribution Matrix"
-width="100%"
-/>
+<img width="100%" src="https://ghchart.rshah.org/00FF88/YOUR_USERNAME" alt="GitHub Contribution Matrix"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/MATRIX-CONTRIBUTION%20TRACKER-00FF88?style=for-the-badge&labelColor=050816"/>
 
 </div>
 
 ---
 
-## 📊 GITHUB ACTIVITY MATRIX
+## 📊 GITHUB ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050816&color=00FF88&line=00F5FF&point=FFFFFF&area=true&area_color=9D4EDD&hide_border=true&custom_title=VIKAS%20SAHU%20%7C%20CODING%20ACTIVITY"/>
+<a href="https://github.com/YOUR_USERNAME">
+
+<img src="https://img.shields.io/badge/VIEW-MY%20GITHUB%20ACTIVITY-00F5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050816"/>
+
+</a>
+
+<br/><br/>
+
+**Explore my repositories, commits and contribution history.**
 
 </div>
 
@@ -140,23 +138,25 @@ width="100%"
 
 <div align="center">
 
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=00F5FF&fire=00FF88&currStreakLabel=00F5FF&sideLabels=9D4EDD&dates=FFFFFF"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&background=050816&ring=00F5FF&fire=00FF88&currStreakLabel=00F5FF&sideLabels=9D4EDD&dates=FFFFFF"/>
 
 </div>
 
 ---
 
-## 🏆 GITHUB TROPHIES
-
-## 🏆 GITHUB TROPHIES
+## 🏆 GITHUB ACHIEVEMENTS
 
 <div align="center">
 
-<img
-src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&no-bg=true&column=4"
-alt="GitHub Trophies"
-width="100%"
-/>
+<a href="https://github.com/YOUR_USERNAME">
+
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20ACHIEVEMENTS-9D4EDD?style=for-the-badge&logo=github&logoColor=white&labelColor=050816"/>
+
+</a>
+
+<br/><br/>
+
+**Every commit is a step forward. Every project is a new achievement.**
 
 </div>
 
@@ -238,7 +238,7 @@ width="100%"
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:10102B,100:050816&height=120&section=footer&animation=fadeIn"/>
 
-### <span style="color:#00F5FF">SYSTEM STATUS: ALWAYS LEARNING</span>
+### SYSTEM STATUS: ALWAYS LEARNING
 
 **Thanks for visiting my GitHub profile!**
 
