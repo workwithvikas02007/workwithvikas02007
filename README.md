@@ -1,19 +1,27 @@
+
 <!--
-  VIKAS SAHU | FUTURISTIC GITHUB PROFILE
-  Replace all YOUR_USERNAME and social media placeholders.
+  VIKAS SAHU | ULTIMATE CYBER HACKER GITHUB PROFILE
+  Theme: Matrix Green + Neon Cyan + Purple
+  Replace YOUR_USERNAME with your GitHub username.
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,40:111827,100:00E5FF&text=VIKAS%20SAHU&fontColor=00F5FF&fontSize=65&fontAlignY=40&animation=fadeIn&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=18"/>
+<!-- ANIMATED HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=750&lines=Hello%2C+I'm+Vikas+Sahu;First+Year+BCA+Student;Learning+C+%7C+Python+%7C+Web+Development;Future+Software+Developer;Turning+Ideas+Into+Reality"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,25:071A12,55:10102B,100:00F5FF&text=VIKAS%20SAHU&fontColor=00F5FF&fontSize=65&fontAlignY=40&animation=fadeIn&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=18"/>
+
+<!-- TYPING ANIMATION -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1800&pause=400&color=00FF88&center=true&vCenter=true&width=850&lines=Initializing+Vikas+OS...;Hello%2C+I'm+Vikas+Sahu;First+Year+BCA+Student;Learning+C+%7C+Python+%7C+Web+Development;Entering+the+World+of+Programming...;Future+Software+Developer;ACCESS+GRANTED+%E2%9C%85" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00F5FF&label=PROFILE+VIEWS"/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF88?style=for-the-badge&labelColor=050816"/>
+
+<img src="https://img.shields.io/badge/BUILDING-THE%20FUTURE-9D4EDD?style=for-the-badge&labelColor=050816"/>
 
 <br/><br/>
 
@@ -25,11 +33,22 @@
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 💀 SYSTEM BOOT: ABOUT ME
 
-<img align="right" width="170" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Hey there! I'm **Vikas Sahu** 👋
+```bash
+> Initializing developer profile...
+> Loading user information...
+> Identity: Vikas Sahu
+> Education: BCA - First Year
+> University: Jain University
+> Location: Bangalore, India
+> Role: Aspiring Software Developer
+> Status: Currently Learning
+> Mission: Build. Learn. Innovate.
+> Access Granted ✔
+```
 
 🎓 First Year BCA Student at **Jain University, Bangalore**.
 
@@ -47,7 +66,7 @@ Hey there! I'm **Vikas Sahu** 👋
 
 ---
 
-## ⚡ MY DEVELOPER PROFILE
+## 🧠 DEVELOPER PROFILE
 
 ```javascript
 const vikas = {
@@ -71,5 +90,150 @@ const vikas = {
         "Technology"
     ],
 
-    mindset: "Always Learning 🚀"
+    mindset: "Always Learning 🚀",
+
+    goal: "Become a Skilled Software Developer"
 };
+
+console.log("Welcome to my GitHub profile!");
+```
+
+---
+
+## ⚡ TECH STACK & SKILLS
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,python,html,css,js,vscode,git,github&theme=dark"/>
+
+</div>
+
+---
+
+## 🟢 MATRIX CONTRIBUTION GRID
+
+<div align="center">
+
+<img width="100%" src="https://ghchart.rshah.org/00FF88/YOUR_USERNAME"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CONTRIBUTION%20MODE-ACTIVE-00FF88?style=for-the-badge&labelColor=050816"/>
+
+</div>
+
+---
+
+## 📊 GITHUB ACTIVITY MATRIX
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050816&color=00FF88&line=00F5FF&point=FFFFFF&area=true&area_color=9D4EDD&hide_border=true&custom_title=VIKAS%20SAHU%20%7C%20CODING%20ACTIVITY"/>
+
+</div>
+
+---
+
+## 🔥 GITHUB STREAK SYSTEM
+
+<div align="center">
+
+<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=00F5FF&fire=00FF88&currStreakLabel=00F5FF&sideLabels=9D4EDD&dates=FFFFFF"/>
+
+</div>
+
+---
+
+## 🏆 GITHUB TROPHIES
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+
+</div>
+
+---
+
+## 💻 HACKER TERMINAL
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=1300&pause=300&color=00FF41&center=true&vCenter=true&width=850&lines=%3E+Booting+Vikas+OS...;%3E+Loading+Cyber+Environment...;%3E+Scanning+Repositories...;%3E+Initializing+Python+Engine...;%3E+Compiling+C+Programs...;%3E+Building+Web+Projects...;%3E+Learning+Never+Stops...;%3E+SYSTEM+STATUS%3A+ONLINE"/>
+
+</div>
+
+```bash
+┌──(vikas㉿github)-[~/developer]
+│
+├── $ whoami
+│   └── Vikas Sahu
+│
+├── $ current_status
+│   └── Learning Mode
+│
+├── $ languages
+│   ├── C
+│   ├── Python
+│   ├── HTML
+│   ├── CSS
+│   └── JavaScript
+│
+├── $ mission
+│   └── Become a Software Developer
+│
+└── $ exit
+    └── See you in the next commit!
+```
+
+---
+
+## 🌌 CURRENT DEVELOPER MISSION
+
+<div align="center">
+
+| Mission | Status |
+|:---|:---:|
+| Learn C Programming | ⚡ Learning |
+| Learn Python | ⚡ Learning |
+| Master HTML & CSS | ⚡ Learning |
+| Explore JavaScript | 🔄 In Progress |
+| Build Real Projects | 🚀 Ongoing |
+| Become a Software Developer | 🎯 Mission |
+
+</div>
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00F5FF"/>
+</a>
+
+</div>
+
+---
+
+## ⚡ DEVELOPER QUOTE
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=9D4EDD&center=true&vCenter=true&width=800&lines=Code.+Debug.+Learn.+Repeat.;Every+Expert+Was+Once+A+Beginner.;Dream+Big.+Build+Bigger.;The+Future+Belongs+To+Builders."/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:10102B,100:050816&height=120&section=footer&animation=fadeIn"/>
+
+### <span style="color:#00F5FF">SYSTEM STATUS: ALWAYS LEARNING</span>
+
+**Thanks for visiting my GitHub profile!**
+
+<img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-00FF88?style=for-the-badge&labelColor=050816"/>
+
+</div>
