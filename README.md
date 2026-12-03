@@ -1,6 +1,6 @@
 
-<!-- VIKAS SAHU | CYBER HACKER PROFILE -->
-<!-- Replace ALL occurrences of YOUR_USERNAME with your GitHub username -->
+<!-- VIKAS SAHU | MATRIX CYBER HACKER PROFILE -->
+<!-- IMPORTANT: Replace YOUR_USERNAME with your actual GitHub username -->
 
 <div align="center">
 
@@ -32,7 +32,6 @@
 
 ```bash
 > Initializing developer profile...
-> Loading user information...
 > Identity: Vikas Sahu
 > Education: BCA - First Year
 > University: Jain University
@@ -106,11 +105,11 @@ console.log("Welcome to my GitHub profile!");
 
 <div align="center">
 
-<img width="100%" src="https://ghchart.rshah.org/00FF88/YOUR_USERNAME" alt="GitHub Contribution Matrix"/>
+<img width="100%" src="https://contribkit.app/user/YOUR_USERNAME.svg" alt="GitHub Contribution Calendar"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/MATRIX-CONTRIBUTION%20TRACKER-00FF88?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/SYSTEM-MATRIX%20ONLINE-00FF88?style=for-the-badge&labelColor=050816"/>
 
 </div>
 
@@ -121,14 +120,14 @@ console.log("Welcome to my GitHub profile!");
 <div align="center">
 
 <a href="https://github.com/YOUR_USERNAME">
-
-<img src="https://img.shields.io/badge/VIEW-MY%20GITHUB%20ACTIVITY-00F5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=050816"/>
-
+<img src="https://img.shields.io/badge/EXPLORE-MY%20GITHUB%20ACTIVITY-00F5FF?style=for-the-badge&logo=github&labelColor=050816"/>
 </a>
 
 <br/><br/>
 
-**Explore my repositories, commits and contribution history.**
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW-MY%20REPOSITORIES-9D4EDD?style=for-the-badge&logo=github&labelColor=050816"/>
+</a>
 
 </div>
 
@@ -148,9 +147,9 @@ console.log("Welcome to my GitHub profile!");
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/YOUR_USERNAME?tab=achievements">
 
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20ACHIEVEMENTS-9D4EDD?style=for-the-badge&logo=github&logoColor=white&labelColor=050816"/>
+<img src="https://img.shields.io/badge/UNLOCK-MY%20GITHUB%20ACHIEVEMENTS-9D4EDD?style=for-the-badge&logo=github&labelColor=050816"/>
 
 </a>
 
